@@ -141,3 +141,23 @@ All questions, team formation, and discussions will take place on the Kaggle pla
 > **[Go to the Official Kaggle Discussion Forum](https://www.kaggle.com/competitions/banana/discussion)**
 
 Happy Hacking!
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** not detected
+- **Last updated:** 2025-09-07
+- **License:** Apache License 2.0
+
+### Project structure
+
+- `.allstar/`
+- `.gitignore`
+- `LICENSE`
+- `assets/`
+- `examples/`
+- `guides/`
+
+### Getting started
+
+Run steps are not documented in the files at the top level. See the original notes above.
